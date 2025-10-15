@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спектакль "Старость"</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: #2c3e50 url('https://i.ibb.co/Wp6rt8Qb/mm-Copy.jpg') center/cover fixed;
+        }
+        .container {
+            display: flex;
+            max-width: 1200px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+            min-height: 600px;
+        }
+        .left-column { flex: 1; padding: 40px; display: flex; flex-direction: column; }
+        .columns-wrapper { display: flex; gap: 40px; flex: 1; }
+        .column { flex: 1; }
+        .date-item { margin-bottom: 25px; padding-bottom: 25px; border-bottom: 1px solid #eee; }
+        .date { font-weight: bold; color: #333; font-size: 16px; margin-bottom: 5px; }
+        .location { color: #666; font-size: 14px; line-height: 1.4; }
+        .cast-title { font-weight: bold; color: #333; font-size: 18px; margin-bottom: 20px; }
+        .cast-member { margin-bottom: 12px; color: #444; font-size: 15px; }
+        .director-section { margin-top: auto; padding-top: 30px; text-align: center; }
+        .director-name { font-size: 28px; font-weight: bold; color: #222; margin-bottom: 10px; }
+        .telegram-link { font-size: 18px; color: #0088cc; text-decoration: none; font-weight: bold; margin-bottom: 10px; display: block; }
+        .spectacle-title { font-size: 20px; font-weight: bold; color: #333; font-style: italic; }
+        .right-column { flex: 1; background: #f5f5f5; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 40px; }
+        .photo-container { width: 300px; height: 400px; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+        .main-photo { width: 100%; height: 100%; object-fit: cover; }
+        .text-content { text-align: center; margin-top: 30px; max-width: 400px; }
+        .main-text { font-size: 18px; line-height: 1.6; color: #333; margin-bottom: 20px; }
+        .title { font-size: 24px; font-weight: bold; color: #222; margin-bottom: 15px; }
+        @media (max-width: 768px) {
+            .container { flex-direction: column; }
+            .columns-wrapper { flex-direction: column; gap: 20px; }
+            .left-column, .right-column { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-column">
+            <div class="columns-wrapper">
+                <div class="column">
+                    <div class="date-item"><div class="date">09.11.2025, 15:00</div><div class="location">Культурный центр ЗИЛ<br>Восточная ул., 4к1</div></div>
+                    <div class="date-item"><div class="date">11.11.2025, 20:00</div><div class="location">Тургеневская библиотека,<br>Бобров переулок, 6к1</div></div>
+                    <div class="date-item"><div class="date">25.11.2025, 20:00</div><div class="location">Тургеневская библиотека,<br>Бобров переулок, 6к1</div></div>
+                </div>
+                <div class="column">
+                    <div class="cast-title">В спектакле играют:</div>
+                    <div class="cast-member">Карина</div><div class="cast-member">Тимофей</div><div class="cast-member">Галина Гаал</div><div class="cast-member">Дмитрий Алексеев</div>
+                    <div class="cast-member">Анна Шуткевич</div><div class="cast-member">Ольга Спиридонова</div><div class="cast-member">Анна Корникова</div><div class="cast-member">Леонид Краснер</div>
+                    <div class="cast-member">Вита</div><div class="cast-member">Мария Варденга</div>
+                </div>
+            </div>
+            <div class="director-section">
+                <div class="director-name">Режиссер: Юлия Пономаренко</div>
+                <a href="https://t.me/spazmme" class="telegram-link" target="_blank">https://t.me/spazmme</a>
+                <div class="spectacle-title">Спектакль "Старость"</div>
+            </div>
+        </div>
+        <div class="right-column">
+            <div class="photo-container">
+                <img src="https://i.ibb.co/nsvRgGDQ/photo-2025-10-15-20-51-59.jpg" alt="Спектакль" class="main-photo">
+            </div>
+            <div class="text-content">
+                <div class="title">Приходите поболтать о старости</div>
+                <div class="main-text">Вас ждёт документально-игровая постановка, в которой актёры делятся личными историями. Как мы понимаем старость? Возможно ли ощущать себя старым в двадцать лет? Можно ли быть юным в зрелости? Разве одиночество, бессилие и немощь случаются лишь в преклонном возрасте? А вдруг старость это ещё и свобода, и драйв? Поговорим о личном опыте, болях и радостях, и может даже обнимемся.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
